@@ -11,3 +11,6 @@ Noise is added independently to both theta and alpha (the target), but the noise
 sin(theta) and theta columns are largely similar for small angles, but the noise input for both of them is the same, so the noise largely cancels when comparing the columns; that way even the small difference of theta^3 / 6 becomes apparent to the model.
 Standardization makes sure that large features (theta^3) and smaller features (theta) get penalized equally by gradient descent. 
 Refitting was needed because soft-thresholding nudged all the weights towards zero by a small amount (t), so I had to refit the model so the weights accurately reflected the true value the model calculated on the physics
+
+
+
