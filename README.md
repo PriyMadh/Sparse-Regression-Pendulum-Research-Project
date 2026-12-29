@@ -13,4 +13,8 @@ Standardization makes sure that large features (theta^3) and smaller features (t
 Refitting was needed because soft-thresholding nudged all the weights towards zero by a small amount (t), so I had to refit the model so the weights accurately reflected the true value the model calculated on the physics
 
 
+Please View these Images of the Heatmaps of the Results:
+
+<img width="3150" height="825" alt="image" src="https://github.com/user-attachments/assets/dae448c2-9815-4e94-838e-de829e883c1e" />
+
 
