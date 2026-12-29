@@ -1,0 +1,68 @@
+
+Trial 1  |  release angle = 0.379 rad  |  612 training rows
+  lambda = 0.001  |  training RMSE = 0.115391 rad/s^2
+  Selected coefficients (all omitted terms are zero)
+    theta              -20.866188170
+    omega              -0.043339752
+    cos(theta)         +9.226971569
+    theta^3            -2.917682660
+    omega^2            +0.015154745
+    theta*omega        +0.473400684
+    intercept          -8.967480786
+
+Trial 2  |  release angle = 0.422 rad  |  825 training rows
+  lambda = 0.001  |  training RMSE = 0.092952 rad/s^2
+  Selected coefficients (all omitted terms are zero)
+    theta              -12.580257222
+    omega              -0.024144065
+    sin(theta)         -8.689310100
+    theta^2            +0.824047235
+    omega^2            -0.034389180
+    sin(theta)*omega   +0.111948241
+    intercept          +0.003464445
+
+Trial 3  |  release angle = 0.778 rad  |  800 training rows
+  lambda = 0.01  |  training RMSE = 0.259914 rad/s^2
+  Selected coefficients (all omitted terms are zero)
+    theta              -0.202968843
+    omega              -0.058015133
+    sin(theta)         -21.100549268
+    cos(theta)         +3.148301417
+    sin(theta)*omega   +0.254902767
+    intercept          -2.758747427
+
+Trial 4  |  release angle = 0.200 rad  |  405 training rows
+  lambda = 0.1  |  training RMSE = 0.134113 rad/s^2
+  Selected coefficients (all omitted terms are zero)
+    sin(theta)         -21.434136188
+    intercept          -0.070793955
+
+Trial 5  |  release angle = 0.998 rad  |  51 training rows
+  lambda = 0.003  |  training RMSE = 1.051192 rad/s^2
+  Selected coefficients (all omitted terms are zero)
+    theta              -20.268121440
+    omega              -0.213683235
+    cos(theta)         +16.072078600
+    theta^3            -4.607885672
+    sin(theta)*omega   -0.418692675
+    intercept          -14.826225587
+
+Trial 6  |  release angle = 0.856 rad  |  1051 training rows
+  lambda = 0.001  |  training RMSE = 0.135058 rad/s^2
+  Selected coefficients (all omitted terms are zero)
+    theta              -0.017204885
+    omega              -0.030223121
+    sin(theta)         -21.368909865
+    omega^2            -0.032164848
+    sin(theta)*omega   +0.197319423
+    intercept          +0.063621432
+
+Trial 7  |  release angle = 0.571 rad  |  338 training rows
+  lambda = 0.003  |  training RMSE = 0.384381 rad/s^2
+  Selected coefficients (all omitted terms are zero)
+    sin(theta)         -21.554026991
+    omega^2            -0.012178908
+    theta*omega        +0.131778270
+    intercept          +0.064362945
+
+Saved pendulum_training_heatmaps.png
