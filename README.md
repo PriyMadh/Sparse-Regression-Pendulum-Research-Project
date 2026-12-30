@@ -19,9 +19,18 @@ Refitting was needed because soft-thresholding nudged all the weights towards ze
 
 Please View these Images of the Heatmaps of the Results:
 
+Constant Noise:
+
 <img width="3150" height="825" alt="image" src="https://github.com/user-attachments/assets/dae448c2-9815-4e94-838e-de829e883c1e" />
 
+Scaled Noise:
+
 <img width="3150" height="825" alt="image" src="https://github.com/user-attachments/assets/0ccbb6b1-b3f7-42b4-902e-3a8d35347a4b" />
+
+Actual Experiment (notice the increase in loss between a sine-only model and theta-only model as release angle increases):
+
+<img width="1650" height="990" alt="image" src="https://github.com/user-attachments/assets/e35cd99f-7e42-4697-9b96-399b6d64b88c" />
+
 
 
 
